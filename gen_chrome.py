@@ -121,11 +121,13 @@ NAV = [
 
 def head(title, desc, canonical, ld_json):
     import json as _j
+    # The home page title names the maker after the written title. Social titles stay as written.
+    page_title = title + " | Chris Izworski" if canonical == SITE + "/" else title
     return (
         '<!DOCTYPE html><html lang="en"><head>'
         '<meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
-        f'<title>{title}</title>'
+        f'<title>{page_title}</title>'
         f'<meta name="description" content="{desc}">'
         f'<link rel="canonical" href="{canonical}">'
         '<link rel="author" href="https://chrisizworski.com/chris-izworski/">'
