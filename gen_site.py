@@ -149,6 +149,7 @@ def build_index():
         '<a href="/saginaw-river.html">Saginaw River</a>'
         '<a href="/launches-and-access.html">Launches and access</a>'
         '</div>'
+        + '<p style="margin:24px 0;font-size:18px"><a href="/chris-izworski.html">Chris Izworski on choosing between two shores</a> →</p>'
         + FOOTER
     )
     (OUT / "index.html").write_text(head(
